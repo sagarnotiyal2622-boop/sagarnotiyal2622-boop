@@ -6,7 +6,7 @@ I build Windows tools that you can use by voice or keyboard. My current project,
 
 <img src="./commands.svg" width="100%" alt="TITAN command examples. Say Hey Titan, ask it to open YouTube in Hindi, or press Ctrl+Alt+Space to type.">
 
-[![Download TITAN for Windows](./download.svg)](https://github.com/sagarnotiyal2622-boop/TITAN/releases/download/v1.0.1/TITAN.exe)
+[![Download TITAN for Windows](./download.svg)](https://github.com/sagarnotiyal2622-boop/TITAN/releases/latest/download/TITAN.exe)
 
 [Release notes & checksums](https://github.com/sagarnotiyal2622-boop/TITAN/releases/latest) &nbsp; · &nbsp; [Source ZIP](https://github.com/sagarnotiyal2622-boop/TITAN/archive/refs/heads/main.zip) &nbsp; · &nbsp; [हिंदी कमांड गाइड](https://github.com/sagarnotiyal2622-boop/TITAN/blob/main/docs/TITAN-HI.md)
 
